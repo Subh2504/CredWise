@@ -472,6 +472,18 @@ function App() {
           The SBI ₹200 floor follows its published illustration. Verify rates
           and minimum dues against your latest statement. Presets do not update
           automatically.
+          <p
+            css={{
+              marginTop: 14,
+              paddingTop: 12,
+              borderTop: "1px solid rgba(184, 140, 56, 0.28)",
+              fontSize: 12,
+              lineHeight: 1.65,
+              textAlign: "center",
+            }}
+          >
+            <strong>Disclaimer:</strong> CredWise is a financial technology prototype developed for educational and demonstration purposes. All calculations and projections are indicative and may differ from actual issuer charges. CredWise is not affiliated with any bank or financial institution and does not provide professional financial advice.
+          </p>
         </footer>
       </main>
     </>
