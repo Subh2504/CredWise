@@ -1,10 +1,14 @@
 # CredWise
 
+**Pull requests** [![Pull request checks](https://github.com/Subh2504/CredWise/actions/workflows/pages.yml/badge.svg?event=pull_request)](https://github.com/Subh2504/CredWise/actions/workflows/pages.yml?query=event%3Apull_request) · **Main** [![Main deployment](https://github.com/Subh2504/CredWise/actions/workflows/pages.yml/badge.svg?branch=main&event=push)](https://github.com/Subh2504/CredWise/actions/workflows/pages.yml?query=branch%3Amain+event%3Apush)
+
 CredWise is a browser-based credit card repayment planner. Compare monthly payments, estimate interest and GST, explore EMI offers and export a repayment schedule.
 
 [Open CredWise](https://subh2504.github.io/CredWise/) · [Deployment status](https://github.com/Subh2504/CredWise/actions/workflows/pages.yml)
 
 ## Development
+
+Pull requests targeting `main` run the calculation tests, TypeScript checks and Vite build without publishing. Pushes to `main` and manual runs on `main` deploy the tested build to GitHub Pages only after all checks pass.
 
 React, strict TypeScript, Emotion, Lucide and Vite. Use Node 24 and npm. From the extracted CredWise folder run `npm ci`, then `npm run dev`. Open the printed URL. Run `npm test` for calculation tests and `npm run build` for the static dist folder. Serve dist over HTTP or HTTPS. Use HTTPS or localhost for saved plan IDs.
 
